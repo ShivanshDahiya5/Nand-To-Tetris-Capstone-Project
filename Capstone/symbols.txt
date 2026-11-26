@@ -1,0 +1,5 @@
+# type     name                 address
+label     LOOP                 10
+label     INFINITE_LOOP        23
+variable  counter              16
+variable  address              17
